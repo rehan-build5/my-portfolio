@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of a BCA student and aspiring developer." />
+  <title>Mogal Rehan | Developer Portfolio</title> <!-- Mogal Rehan: apna naam -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">&lt;Mogal Rehan/&gt;</a> <!-- Mogal Rehan -->
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Hi, my name is</p>
+        <h1>Mogal Rehan<span class="dot">.</span></h1> <!-- Mogal Rehan -->
+        <h2>I'm a <span id="typed" class="typed"></span><span class="cursor">|</span></h2>
+        <p class="hero-text">
+          BCA student building things for the web. I focus on clean HTML, CSS and JavaScript,
+          and I'm learning Python + Flask for backend development. <!-- The Hero: 1-2 line apna intro -->
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>01.</span> About Me</h2>
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              I'm a 3rd year BCA student.I started coding in 7/2024 and have build nothing just wasted time of my life. <!--  -->
+            </p>
+            <p>
+              Right now I'm working on front-end development and moving towards full-stack
+              with Python and Flask.
+            </p>
+            <p>Technologies I work with:</p>
+            <ul class="tech-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>Flask (learning)</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <div class="avatar">RM</div> <!-- TODO: baad me <img src="me.jpg"> laga sakte ho -->
+            <ul class="facts">
+              <li><strong>Education</strong> BCA (3rd year)</li>
+              <li><strong>Location</strong> India</li>
+              <li><strong>Focus</strong> Web Development</li>
+              <li><strong>Status</strong> Open to internships</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title"><span>02.</span> Skills</h2>
+        <div class="skills-grid reveal">
+          <!-- data-level = percentage. Apne honest level ke hisaab se badlo. -->
+          <div class="skill">
+            <div class="skill-head"><span>HTML5</span><span>85%</span></div>
+            <div class="bar"><div class="fill" data-level="85"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>CSS3</span><span>75%</span></div>
+            <div class="bar"><div class="fill" data-level="75"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>JavaScript</span><span>60%</span></div>
+            <div class="bar"><div class="fill" data-level="60"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Python</span><span>50%</span></div>
+            <div class="bar"><div class="fill" data-level="50"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Flask</span><span>20%</span></div>
+            <div class="bar"><div class="fill" data-level="20"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Git &amp; GitHub</span><span>55%</span></div>
+            <div class="bar"><div class="fill" data-level="55"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>03.</span> Projects</h2>
+        <div class="projects-grid">
+
+          <article class="card reveal">
+            <div class="card-top">
+              <span class="folder">&#128193;</span>
+              <div class="card-links">
+                <a href="#" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a> <!-- TODO: real repo link -->
+                <a href="#" target="_blank" rel="noopener" aria-label="Live demo">Live</a> <!-- TODO: live link -->
+              </div>
+            </div>
+            <h3>Developer Portfolio</h3> <!--  -->
+            <p>Responsive Dark portfolio built with HTML , CSS and JavaScript. DEployed on Github</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top">
+              <span class="folder">&#128193;</span>
+              <div class="card-links">
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" target="_blank" rel="noopener">Live</a>
+              </div>
+            </div>
+            <h3>Project Name 2</h3>
+            <p>Kya banaya, kis problem ke liye, aur tumne kya seekha. 2 line me.</p>
+            <ul class="tags"><li>Python</li><li>Flask</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top">
+              <span class="folder">&#128193;</span>
+              <div class="card-links">
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+                <a href="#" target="_blank" rel="noopener">Live</a>
+              </div>
+            </div>
+            <h3>Project Name 3</h3>
+            <p>Kya banaya, kis problem ke liye, aur tumne kya seekha. 2 line me.</p>
+            <ul class="tags"><li>JavaScript</li><li>API</li></ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container narrow">
+        <h2 class="section-title center"><span>04.</span> Get In Touch</h2>
+        <p class="center muted">
+          Internship, freelance ya sirf hello, mera inbox open hai.
+        </p>
+
+        <!--
+          Abhi form sirf frontend validate karta hai (script.js).
+          Baad me Flask: <form action="/contact" method="POST"> ya fetch('/api/contact').
+        -->
+        <form id="contactForm" class="form reveal" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <small class="error" data-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <small class="error" data-for="email"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+            <small class="error" data-for="message"></small>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formStatus" class="form-status" role="status"></p>
+        </form>
+
+        <div class="socials center">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> <!-- TODO -->
+          <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> <!-- TODO -->
+          <a href="mailto:you@example.com">Email</a> <!-- TODO -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Your Name. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
